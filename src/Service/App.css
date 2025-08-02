@@ -1,0 +1,473 @@
+   /*for all boxes*/
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color:#14185C;
+
+
+  color: white;
+  margin: 0;
+}
+
+/*Container */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem;
+ background-color:#14185C;
+  border-radius: 10px;
+}
+
+/* for Back Button  */
+.back-button {
+  display: inline-block;
+  margin-bottom: 2rem;
+  padding: 0.5rem 1rem;
+  background: rgba(153, 192, 14, 0.1);
+  color: rgb(168, 37, 37);
+  text-decoration: none;
+  border: 1px solid #20b4b4;
+  border-radius: 10px;
+  transition: all 0.6s ease;
+}
+
+.back-button:hover {
+  background: rgba(197, 19, 19, 0.2);
+}
+
+/* Explanation Box */
+.explanation-box {
+  background-color: #0a0066;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin: 1rem 0 2rem;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+}
+
+.explanation-box h4 {
+  margin-top: 0;
+  font-size: 1.5rem;
+  color: #ecf5ef;
+}
+
+.explanation-box p {
+  margin-bottom: 1rem;
+  color: #d1dbd8;
+}
+
+input[type="radio"] {
+  margin-right: 0.5rem;
+}
+
+label {
+  font-size: 17px;
+  color: whitesmoke;
+  margin-right: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* for Vote Buttons*/
+button {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 225px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  width: 25%;
+  margin: 10px;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.red {
+  background-color:#3361F7;
+}
+
+.red:hover {
+  background-color: #29d9df;
+}
+
+.green {
+  background-color: #A01312;
+}
+
+.green:hover {
+  background-color: #082d72;
+}
+
+.reset-button {
+  background-color: #135ea5;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-top: 1.5rem;
+}
+
+.reset-button:hover {
+  background-color: #24af42;
+}
+
+/* Vote Result Bars */
+.vote-container {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.result-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.bar {
+  flex: 1;
+  height: 20px;
+  background-color: #4040c9;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0 10px;
+}
+
+.guilty-fill {
+  background-color: #cf1313;
+  height: 100%;
+  transition: width 0.4s ease;
+}
+
+.not-guilty-fill {
+  background-color: #3b82f6;
+  height: 100%;
+  transition: width 0.4s ease;
+}
+
+/* === Comment Section === */
+.demo-section {
+  margin-bottom: 3rem;
+}
+
+.demo-card {
+  background:  #0a0066 ;
+  border-radius: 15px;
+  padding: 2rem;
+  border: 1px solid rgba(108, 151, 120, 0.2);
+  margin-top: 1rem;
+}
+
+.styled-input {
+  width: 100%;
+  padding: 0.75rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  border: 2px solid #4ecdc4;
+  background: #0a0066 ;
+  color: #e7dada;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.styled-input:focus {
+  outline: none;
+  border-color: #2eb8b0;
+  box-shadow: 0 0 0 3px rgba(78, 205, 196, 0.3);
+}
+
+.button {
+  background: #1C205C;
+  color: white;
+  border-radius: 25px;
+  padding: 0.75rem 1.5rem;
+  margin: 0.5rem 0;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 80vh;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(231, 46, 46, 0.2);
+}
+
+/* === Comment Card === */
+.component {
+  margin-bottom: 1rem;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-bottom: 0.5rem;
+}
+ 
+
+.header {
+  background-color: #1d1d9b; /* Dark blue/purple background */
+  padding:0.8rem;
+  margin:0.8rem;
+ border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.logo {
+  display: flex;
+ align-items: center;
+  font-weight: bold;
+  font-size: 1.4rem;
+  color: white;
+  text-decoration: none;
+  user-select: none;
+}
+
+.logo svg {
+  stroke: #ffcc00; /* Highlight the SVG icon with a yellowish stroke */
+}
+
+.link-En a {
+  color: #ffcc00;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.link-En a:hover {
+  background-color: #ffcc00;
+  color: #1e1e3f;
+  cursor: pointer;
+}
+
+
+
+
+
+/* For footer styles */
+footer {
+  background-color:#092581;
+  padding: 0.8rem;
+  margin: 0.8rem;
+  border-radius: 20px;
+  text-align: center;
+  border-top: 1px solid #ddd;
+}
+
+footer img {
+  max-width: 60px;
+  height: auto;
+  margin: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+@media (max-width: 600px) {
+  footer {
+    padding: 1.5rem 0.5rem;
+  }
+
+}
+/* App Container */
+.voting-App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #10d4cb;
+}
+
+
+
+header h1 {
+  font-size: 2rem;
+  color: #f5f5f5;
+}
+
+/* Footer Styles */
+footer {
+  background-color: #052977;
+  color: #ccc;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  border-top: 2px solid #333;
+ 
+}
+
+footer img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 0.5rem;
+}
+
+/* Navigation Grid */
+.navigation {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  background:rgb(15, 18, 189);
+}
+
+/* NavCard Styles */
+.navigation a {
+  background-color: #32aa6e;
+  color: #fff;
+  text-decoration: none;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s, background 0.3s;
+}
+
+.navigation a:hover {
+  background-color: #3a3a3a;
+  transform: translateY(-5px);
+
+}
+
+.navigation h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+
+}
+
+.navigation p {
+  font-size: 0.95rem;
+  color: #ccc;
+  margin-bottom: 0.7rem;
+}
+
+.emojis {
+  font-size: 1.1rem;
+  display: block;
+  color: #ff4d4d;
+}
+
+/* Main Layout */
+main {
+  flex: 1;
+  padding: 1rem;
+}
+
+/* Responsive Typography */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  .navigation {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    background-color: #052977;
+  }
+
+  .navigation a {
+    padding: 1rem;
+  }
+
+  footer img {
+    width: 80px;
+  }
+
+  .emojis {
+    font-size: 1rem;
+  }
+}
+
+/* Voting Interface Styling */
+/* === Body and App Background === */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom, #0f1124, #1f1f4d); /* Background gradient */
+  color: #fff;
+}
+
+.voting-App {
+  background-color: #062077;  /* Darker background */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+main {
+  flex: 1;
+  padding: 2rem;
+  margin-bottom: 2rem; /* Space below main content */
+}
+
+footer {
+  background-color: #0aa3a3;
+  width: 100%;
+  height: 100%;
+  padding: auto;
+  text-align: center;
+  color: #aaa;
+  margin-top: 1.5rem; /* Space above footer */
+}
+
+/* === Navigation Container & Gap Between Cards === */
+.navigation {
+  background-color:#2d1c8d;
+  display: flex;
+  flex-direction: column;
+  gap: 10rem;  /* Increased gap between navcards */
+  padding: 2rem;
+  margin: auto;
+  border: 20px;
+}
+
+/* === NavCard Styling === */
+.navcard {
+  background-color: #972f5b;  /* Slightly lighter bg */
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navcard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+
+}
+
+/* === NavCard Text Styles === */
+.navcard h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #fff;
+}
+
+.navcard p {
+  margin: 0.5rem 0;
+  color: #ccc;
+}
+
+.emojis {
+  font-size: 1.2rem;
+  color: #ffcc00;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .navigation {
+    padding: 1rem;
+    gap: 1.5rem; /* slightly smaller gap on mobile */
+  }
+  .navcard {
+    padding: 1rem;
+  }
+}
